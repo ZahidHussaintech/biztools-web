@@ -105,7 +105,7 @@ ${JSON.stringify(
   ];
 
   return (
-    <div className="bg-[#111827] border border-slate-800 rounded-2xl p-5 sm:p-8 shadow-xl">
+    <div className="w-full max-w-full overflow-hidden bg-[#111827] border border-slate-800 rounded-2xl p-4 sm:p-8 shadow-xl">
       {/* Accessible Tool Tabs (44px+ height & generous spacing) */}
       <div role="tablist" aria-label="Free Marketing Tools" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 mb-8">
         {tabs.map((tab) => {
@@ -132,7 +132,7 @@ ${JSON.stringify(
 
       {/* TOOL 1: SEO Meta & SERP Preview */}
       {activeTab === 'meta' && (
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full min-w-0">
           <div className="space-y-4">
             <div>
               <div className="flex justify-between text-xs mb-1.5">
@@ -185,15 +185,15 @@ ${JSON.stringify(
           <div className="space-y-4">
             <div className="bg-white rounded-xl p-4 text-left" aria-label="Google Search Result Preview">
               <p className="text-xs text-slate-600 truncate">{pageUrl}</p>
-              <p className="text-[#1a0dab] text-base font-medium leading-snug mt-0.5 line-clamp-1">
+              <p className="text-[#1a0dab] text-base font-medium leading-snug mt-0.5 break-words line-clamp-2">
                 {metaTitle || 'Your Page Title Appears Here'}
               </p>
-              <p className="text-xs text-slate-700 mt-1 line-clamp-2">
+              <p className="text-xs text-slate-700 mt-1 break-words line-clamp-3">
                 {metaDesc || 'Your meta description preview in Google search results.'}
               </p>
             </div>
 
-            <div className="relative bg-slate-950 border border-slate-800 rounded-xl p-4">
+            <div className="relative w-full max-w-full overflow-hidden bg-slate-950 border border-slate-800 rounded-xl p-4">
               <button
                 onClick={() => copyText(generatedMetaCode)}
                 className="min-h-[40px] mb-3 inline-flex items-center gap-1.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-semibold px-3.5 py-2 rounded-lg cursor-pointer"
@@ -201,7 +201,7 @@ ${JSON.stringify(
                 {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
                 {copied ? 'Copied HTML' : 'Copy Meta Tags'}
               </button>
-              <pre className="text-xs text-emerald-300 overflow-x-auto leading-relaxed">{generatedMetaCode}</pre>
+              <pre className="text-xs text-emerald-300 whitespace-pre-wrap break-all leading-relaxed max-w-full">{generatedMetaCode}</pre>
             </div>
           </div>
         </div>

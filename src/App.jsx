@@ -49,6 +49,7 @@ function Navbar() {
           <NavLink to="/blog" className={linkClass}>Guides & Reviews</NavLink>
           <NavLink to="/about" className={linkClass}>About</NavLink>
           <NavLink to="/contact" className={linkClass}>Contact</NavLink>
+          <a href="https://app.zahidhussainofficial.com/" target="_blank" rel="noreferrer" className="text-amber-300 hover:text-amber-200 font-medium transition">Full Site Audit ↗</a>
         </nav>
 
         <div className="hidden md:block">
@@ -79,6 +80,8 @@ function Navbar() {
           <NavLink to="/blog" onClick={() => setOpen(false)} className="min-h-[44px] flex items-center text-slate-200">Guides & Reviews</NavLink>
           <NavLink to="/about" onClick={() => setOpen(false)} className="min-h-[44px] flex items-center text-slate-200">About</NavLink>
           <NavLink to="/contact" onClick={() => setOpen(false)} className="min-h-[44px] flex items-center text-slate-200">Contact</NavLink>
+          <a href="https://app.zahidhussainofficial.com/" target="_blank" rel="noreferrer" onClick={() => setOpen(false)} className="min-h-[44px] flex items-center text-amber-300 font-semibold">Full Site SEO Audit App ↗</a>
+          <a href="https://zahidhussainofficial.com/" target="_blank" rel="noreferrer" onClick={() => setOpen(false)} className="min-h-[44px] flex items-center text-emerald-400 font-semibold">Hire / Custom SaaS ↗</a>
         </nav>
       )}
     </header>
@@ -113,7 +116,10 @@ function Footer() {
           <div className="flex flex-col">
             <Link to="/privacy-policy" className="min-h-[44px] inline-flex items-center hover:text-emerald-400">Privacy Policy</Link>
             <Link to="/terms" className="min-h-[44px] inline-flex items-center hover:text-emerald-400">Terms & Disclaimer</Link>
-            <a href="https://zahidhussainofficial.com" target="_blank" rel="noreferrer" className="min-h-[44px] inline-flex items-center text-emerald-400 hover:underline">
+            <a href="https://app.zahidhussainofficial.com/" target="_blank" rel="noreferrer" className="min-h-[44px] inline-flex items-center text-amber-300 hover:underline">
+              RankReady SEO Audit SaaS →
+            </a>
+            <a href="https://zahidhussainofficial.com/" target="_blank" rel="noreferrer" className="min-h-[44px] inline-flex items-center text-emerald-400 hover:underline">
               Developer Portfolio →
             </a>
           </div>
